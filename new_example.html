@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Product Demo — Backpack Pro</title>
+  <style>
+    :root{
+      --bg:#0f172a;         /* slate-900 */
+      --card:#111827;       /* gray-900 */
+      --muted:#94a3b8;      /* slate-400 */
+      --text:#e5e7eb;       /* gray-200 */
+      --accent:#22c55e;     /* green-500 */
+      --accent-2:#3b82f6;   /* blue-500 */
+      --shadow:0 10px 25px rgba(0,0,0,.25);
+      --radius:16px;
+    }
+    *{box-sizing:border-box}
+    body{
+      margin:0; font-family:system-ui,-apple-system,Segoe UI,Roboto,Inter,Arial;
+      background: radial-gradient(1200px 600px at 70% -10%, #1e293b 0%, transparent 60%), var(--bg);
+      color:var(--text);
+    }
+    .container{max-width:1080px; margin:auto; padding:24px}
+    header{
+      display:flex; align-items:center; justify-content:space-between; gap:12px; margin-bottom:20px;
+    }
+    .brand{font-weight:800; letter-spacing:.5px}
+    .pill{font-size:.85rem; color:var(--muted)}
+    .hero{
+      display:grid; grid-template-columns:1.2fr .8fr; gap:22px;
+    }
+    @media (max-width:900px){ .hero{grid-template-columns:1fr} }
+
+    .card{
+      background:linear-gradient(180deg, rgba(255,255,255,.04), rgba(255,255,255,.02));
+      border:1px solid rgba(255,255,255,.07);
+      border-radius:var(--radius); box-shadow:var(--shadow);
+      overflow:hidden;
+    }
+    .media{
+      position:relative; aspect-ratio:16/9; background:#0b1220;
+    }
+    .media video,.media img{
+      position:absolute; inset:0; width:100%; height:100%; object-fit:cover;
+    }
+    .content{padding:20px}
+    h1{margin:0 0 8px; font-size:clamp(1.4rem, 1.1rem + 1.5vw, 2rem)}
+    p{margin:0 0 12px; color:var(--muted); line-height:1.6}
+    ul{margin:0; padding-left:18px; color:var(--muted)}
+    .row{display:flex; gap:12px; flex-wrap:wrap; margin-top:14px}
+
+    .btn{
+      appearance:none; border:none; border-radius:12px; padding:12px 18px;
+      font-weight:700; cursor:pointer; transition:transform .08s ease, opacity .2s ease, box-shadow .2s ease;
+      box-shadow:0 6px 16px rgba(0,0,0,.25);
+    }
+    .btn:active{transform:translateY(1px)}
+    .btn-primary{background:var(--accent); color:#08130b}
+    .btn-primary:hover{opacity:.9}
+    .btn-secondary{background:transparent; color:var(--text); outline:1px solid rgba(255,255,255,.18)}
+    .btn-secondary:hover{background:rgba(255,255,255,.06)}
+
+    .specs.card{padding:18px}
+    .spec-grid{display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:10px; margin-top:10px}
+    @media (max-width:520px){ .spec-grid{grid-template-columns:1fr} }
+    .spec{background:rgba(255,255,255,.04); border:1px solid rgba(255,255,255,.07); border-radius:12px; padding:12px}
+    .spec dt{font-size:.8rem; color:var(--muted)}
+    .spec dd{margin:4px 0 0; font-weight:700}
+
+    footer{margin-top:28px; color:var(--muted); font-size:.9rem}
+    code{background:rgba(255,255,255,.06); padding:2px 6px; border-radius:8px}
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header>
+      <div class="brand">Backpack Pro</div>
+      <div class="pill">Fall ’25 drop • Free returns</div>
+    </header>
+
+    <section class="hero">
+      <!-- Video / Media -->
+      <div class="card">
+        <div class="media">
+          <!-- Replace src with your own MP4. Poster shows before play -->
+          <video
+            id="demoVideo"
+            src="https://interactive-examples.mdn.mozilla.net/media/cc0-videos/flower.mp4"
+            poster="https://images.unsplash.com/photo-1520975922284-c0d61bfe2f9b?q=80&w=1200&auto=format&fit=crop"
+            controls
+            playsinline
+          >
+            Your browser does not support the video tag.
+          </video>
+        </div>
+        <div class="content">
+          <h1>Everyday carry, upgraded</h1>
+          <p>
+            Meet the Backpack Pro — weather-resistant fabric, ergonomic straps, and a modular interior
+            so your tech, gym gear, and travel docs each have a perfect spot.
+          </p>
+
+          <div class="row">
+            <button class="btn btn-primary" id="buyNow">Buy Now — $129</button>
+            <button class="btn btn-secondary" id="addToCart">Add to Cart</button>
+            <button class="btn btn-secondary" id="watchDemo">Replay Demo</button>
+          </div>
+        </div>
+      </div>
+
+      <!-- Description / Specs -->
+      <aside class="specs card">
+        <h2 style="margin:0 0 6px; font-size:1.1rem;">Why you’ll love it</h2>
+        <ul>
+          <li>Fits 16″ laptop + chargers + daily carry</li>
+          <li>Water-repellent shell, recycled lining</li>
+          <li>Quick-access top pocket for phone/passport</li>
+          <li>Breathable back panel for all-day comfort</li>
+        </ul>
+
+        <div class="spec-grid">
+          <div class="spec">
+            <dl>
+              <dt>Capacity</dt>
+              <dd>22 L</dd>
+            </dl>
+          </div>
+          <div class="spec">
+            <dl>
+              <dt>Weight</dt>
+              <dd>0.9 kg</dd>
+            </dl>
+          </div>
+          <div class="spec">
+            <dl>
+              <dt>Material</dt>
+              <dd>600D ripstop</dd>
+            </dl>
+          </div>
+          <div class="spec">
+            <dl>
+              <dt>Warranty</dt>
+              <dd>5 years</dd>
+            </dl>
+          </div>
+        </div>
+      </aside>
+    </section>
+
+    <footer>
+      Tip: swap the video by changing the <code>src</code> on <code>&lt;video id="demoVideo"&gt;</code>,
+      or embed YouTube with an <code>&lt;iframe&gt;</code>.
+    </footer>
+  </div>
+
+  <script>
+    const cartBtn = document.getElementById('addToCart');
+    const buyBtn  = document.getElementById('buyNow');
+    const watchBtn= document.getElementById('watchDemo');
+    const video   = document.getElementById('demoVideo');
+
+    cartBtn.addEventListener('click', () => {
+      alert('Added to cart 🛒');
+    });
+
+    buyBtn.addEventListener('click', () => {
+      alert('Proceeding to checkout 💳');
+    });
+
+    watchBtn.addEventListener('click', () => {
+      video.currentTime = 0;
+      video.play();
+    });
+  </script>
+</body>
+</html>
