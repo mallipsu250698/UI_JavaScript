@@ -1,0 +1,35 @@
+HTML EMMETS/Shortcuts
+=============
+!
+h1{My First HTML Code}
+ol>li*5{car-$}
+ul>li*5{car-$}
+select>option*20{country-$}
+table>tbody>tr*50>td*5{data-$}
+
+How to use css in HTML files
+=====================
+1.inline CSS(style attribute)(restricted to 1 element)
+<div style=" color: aqua;">let learn css</div>
+2.internal css()(style tag) (restricted to 1 page/file)
+<style></style>
+3. external css() (Application/Project Level)
+  a. write a seperate css file 
+  b. link that css file to html file using<link>
+
+
+How to use Bootstrap in HTML 
+==============================
+-css library: Pre-defined css class names, responsiveness
+-mainted by twitter
+-Bootstrap 5 is the latest version
+- Offical Bootstrap link (https://getbootstrap.com/)
+
+Add the CDN link to the head tag of HTML file
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+
+
+Types of JavaScript
+===========================
+1.Internal JavaScript <script> </script> page level
+2. external JavaScript (seperate js.file)
