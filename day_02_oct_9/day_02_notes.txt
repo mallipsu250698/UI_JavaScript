@@ -33,3 +33,19 @@ Types of JavaScript
 ===========================
 1.Internal JavaScript <script> </script> page level
 2. external JavaScript (seperate js.file)
+
+How to write JavaScript code and execute
+===============================
+1. Browser (frontend development)
+  a. create a javascript file with javascript code
+  b. link the javascript file to html file
+     <script src="flipkart.js"> </script>
+  c. open html file in browser
+
+
+2. Nodejs (BackEnd Development)
+   a. create a javascript file with some javascript code
+   b. run the javascript file with the below command
+      node <filename>.js (make sure nodejs is installed)
+
+Note : Every javascript code that runs on browser might not run in nodejs and vice-versa

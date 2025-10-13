@@ -1,3 +1,3 @@
-function addToCart() {
-        alert('Your Item has been added to cart!!!')
-    }
+function buyNow() {
+    alert('I am buyNow...')
+}
