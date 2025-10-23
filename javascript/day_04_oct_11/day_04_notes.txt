@@ -1,0 +1,61 @@
+DataTypes
+==============
+1. Primitive DataTypes
+2. Non-Primitive DataTypes
+
+
+Primitive:
+    Number: 4, 4.5, -2.3
+    string: 'Sachin', '10', 'true'
+    boolean: true/false
+    undefined: undefined
+    bigint
+    symbol
+
+Non-Primitive : object (objects/Arrays)
+
+
+-- Primitives are immutable, non-Primitives are mutable
+-- Primitives are compared by values, non-Primitives are compared by address
+
+
+undefined vs null  
+================
+- when a variable is declared without any value , javascript will assigns 'undefined' value
+- null is intentional value assigned by developer
+- typeof 'undefined' is undefined, typeof 'null' is Object
+
+Note: even though typeof 'null' is object, null is Primitive value
+
+javascript: is a programming language (created by ECMA), follow ECMAScript Standards
+ECMA: European computer manufacture association
+ECMAScript: Sets of Standards this Standards are followed by javascript
+
+
+ES_5 <= june 2015
+ES_6 = 2015
+ES_7 = 2016
+ES_8 = 2017
+ES_9 = 2018
+ES_10 = 2019
+ES_11 = 2020
+ES_12 = 2021
+ES_13 = 2022
+ES_14 = 2023
+ES_15 = 2024
+
+
+How do you declares variables in javascript
+===========================================
+- variables in javascript can be declared by using either of the below 3 keyword
+     1.var
+     2.let
+     3.const
+
+        var.                   let                     const
+  ==========================================================================
+1. since beginning        1. ECMAScript -6            1. ECMAScript -6
+2. Value can be changed.  2. Value can be changed.    2. Value can't be changed
+3. not mandatory          3. not mandatory            3. Intilization is mandatory
+4. can be re-declared     4. can't be re-declared     4. can't be re-declared 
+5. Function/global        5. Function/global/ block.  5. Function/global/ block scope
